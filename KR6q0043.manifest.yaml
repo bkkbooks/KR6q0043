@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0043_000.yaml, hash: 'sha256:c7a44c64cfd7fe0b248fc2b08f3fd569bda291c0e710c1f4bd03ccf5528d7a55'}
-  - {seq: 1, filename: KR6q0043_001.yaml, hash: 'sha256:6fe4254c6441f5a8bf7adb67cf80527ff77d534fd3b14632b6be8a9c10ae9e8d'}
+  - {seq: 0, filename: KR6q0043_000.yaml, hash: 'sha256:e1e6728a45d311c17315adc794c5f74104bdbb9f18b379f30222ddfe0a70d7ad'}
+  - {seq: 1, filename: KR6q0043_001.yaml, hash: 'sha256:698780c78eaaff5392df21e896cbfb3100c1e16d07d76f909aee23a280626a88'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0043_000.markers.yaml, hash: 'sha256:620af888d9c6736e0ea59c35bb2f048214f4ec0cf6faf1fae3b05a152e933eb7'}
-  - {seq: 1, role: markers, filename: assets/KR6q0043_001.markers.yaml, hash: 'sha256:776e3a9aa64dae8ae8061366888b809458f7078742ea41e6ec22dfd91c7f7e2a'}
+  - {seq: 0, role: markers, filename: assets/KR6q0043_000.markers.yaml, hash: 'sha256:8bd8c21e26ec0fcd3a5f451af7b154da9411ab682cea407f757f89a007f9aaf0'}
+  - {seq: 1, role: markers, filename: assets/KR6q0043_001.markers.yaml, hash: 'sha256:cfa7fea34cd887f346747084b2edd56e7282acf41d7176a75f10fd050ad68d85'}
 table_of_contents:
 - ref:
     seq: 0
@@ -857,7 +857,4 @@ table_of_contents:
   label: 高麗普濟禪師答李相國書
   type: mulu
   level: 1
-hash: sha256:acd7f4c1fd5730949aa2978ba54f16c85c2974bd7232b85f381056193dedb64d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a9410149ca96548ed4affa3ad55c089a9332a9a285e486221a4faa223b9da74e
