@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0043/v1
 canonical_location: https://kanripo.org/bkk/KR6q0043/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 皇明名僧輯略
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0043_000.yaml, hash: 'sha256:e1e6728a45d311c17315adc794c5f74104bdbb9f18b379f30222ddfe0a70d7ad'}
-  - {seq: 1, filename: KR6q0043_001.yaml, hash: 'sha256:698780c78eaaff5392df21e896cbfb3100c1e16d07d76f909aee23a280626a88'}
+  - {seq: 0, filename: KR6q0043_000.yaml, hash: 'sha256:5ee7c0d24487dfd7cb175b41321c98bfc8b1826fbb9b5935eff2f808f38e90e3'}
+  - {seq: 1, filename: KR6q0043_001.yaml, hash: 'sha256:6d62a3b55dd6943107cab4556a1ffd73279d650af6b2d246fb50e31758745bbf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0043_000.markers.yaml, hash: 'sha256:8bd8c21e26ec0fcd3a5f451af7b154da9411ab682cea407f757f89a007f9aaf0'}
-  - {seq: 1, role: markers, filename: assets/KR6q0043_001.markers.yaml, hash: 'sha256:cfa7fea34cd887f346747084b2edd56e7282acf41d7176a75f10fd050ad68d85'}
+  - {seq: 0, role: markers, filename: assets/KR6q0043_000.markers.yaml, hash: 'sha256:278005b8fe6650ab45a39f505e72a96de057a2fc4e38f73dc56b186a34b18eae'}
+  - {seq: 1, role: markers, filename: assets/KR6q0043_001.markers.yaml, hash: 'sha256:62328c1a3f501ec75873f6617fe3125c03ced1de3522ff75dfc2617b902fb6a3'}
 table_of_contents:
 - ref:
     seq: 0
@@ -857,4 +857,7 @@ table_of_contents:
   label: 高麗普濟禪師答李相國書
   type: mulu
   level: 1
-hash: sha256:a9410149ca96548ed4affa3ad55c089a9332a9a285e486221a4faa223b9da74e
+hash: sha256:cd8aca479948c0e65c5d4daba07b915710bb1ce697259dd9a12f54a702dfee79
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
