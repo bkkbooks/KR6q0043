@@ -19,17 +19,17 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0043_000-X.yaml, hash: 'sha256:e1e6728a45d311c17315adc794c5f74104bdbb9f18b379f30222ddfe0a70d7ad'}
+  - {seq: 0, filename: KR6q0043_000-X.yaml, hash: 'sha256:017afe7888c3bdd0b9c92e24ddbea8fa4818957d1a0bd4c25e587f9f37ade871'}
   - {seq: 1, filename: KR6q0043_001-X.yaml, hash: 'sha256:698780c78eaaff5392df21e896cbfb3100c1e16d07d76f909aee23a280626a88'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0043_000-X.markers.yaml, hash: 'sha256:f27145211b3531c9184c96a06f9e57451699511743f85a6ae584eb228c0f64dc'}
+  - {seq: 0, role: markers, filename: assets/KR6q0043_000-X.markers.yaml, hash: 'sha256:83f7650bb767fa0d7c08f8172bf72df890fa2b01cdab892aefd4bf833f8fdfad'}
   - {seq: 1, role: markers, filename: assets/KR6q0043_001-X.markers.yaml, hash: 'sha256:81e7c2aa8b4588a17492ab2ddef96bb7ae938e67a6486c9a3ea49971cd40862d'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6q0043_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 皇明名僧輯略凡例
@@ -855,4 +855,4 @@ table_of_contents:
   label: 高麗普濟禪師答李相國書
   type: mulu
   level: 1
-hash: sha256:78edf9755e9362c992a4b15ccbc1f5bcd3428b142e362a6addfba66d707a27ff
+hash: sha256:757d69d6aa1cae4d8dfa8252c62a058e85e6fc2bdc698f1f3ae2f2ed8261bb03

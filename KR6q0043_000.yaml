@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0043/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 皇明名僧輯略凡例生於元示寂於本朝者録示寂於元者不録楚石以下十家各有語録不能悉具全書其上堂示衆普説拈頌題咏諸雜著等皆録少分附録者宋景濂學士集中所載諸善知識序文志銘亦以曾與本朝者録其少分又附者以失記普濟師朝代故目録楚石琦禪師毒峯善禪師空谷隆禪師天琦瑞禪師傑峯英禪師楚山琦禪師性原明禪師雪庭禪師笑巖寶禪師古音琴禪師附録古鼎銘禪師雪窗光禪師南堂欲禪師徑山悅空禪師佛光普照禪師璧峯金禪師東溟日禪師孤峯德禪師又附高麗普濟禪師
   hash: sha256:468c5724863c184f3181b1b16e8bd70a2a6b5ef92f7a0ace987aa396950fade6
   markers:
   - {type: 其他, offset: 0, content: 皇明名僧輯略凡例, id: KR6q0043_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 皇明名僧輯略
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X84/X84n1581.xml
     old_id: X84n1581
-hash: sha256:5ee7c0d24487dfd7cb175b41321c98bfc8b1826fbb9b5935eff2f808f38e90e3
+hash: sha256:17914a29e24d46801d1df18d4891a0fd5ae8ca8788f98c080ae75351edc0578c
